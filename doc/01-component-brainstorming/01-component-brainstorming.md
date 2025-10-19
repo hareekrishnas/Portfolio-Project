@@ -1,8 +1,8 @@
 # Portfolio Part 1: Component Brainstorming
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) then delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) then delete this comment -->
-- **Due Date**: <!-- TODO: fill with due date and time (e.g., 10/17 @ 3:10 PM EST) then delete this comment -->
+- **Name**: <!-- Hareekrishna Shankarganesh
+- **Dot Number**: <!-- Shankarganesh.2
+- **Due Date**: <!-- 10/17 @ 11:59 PM EST
 
 ## Assignment Overview
 
@@ -111,6 +111,8 @@ Also, protip: you can preview what your response looks like by hitting
 the magnifying glass icon in the upper-right corner or pressing CTRL+K and
 then V. This kind of button combination is called a chord, for whatever
 reason -->
+
+My interests include 
 
 ## Assignment
 
